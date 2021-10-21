@@ -36,3 +36,29 @@ d. Output from Eclipse:
 [INFO] Total time:  1.557 s
 [INFO] Finished at: 2021-10-21T15:05:20-04:00
 [INFO] ------------------------------------------------------------------------
+
+4. Now, there is a Classes & a test-classes folder in the target folder.
+
+5. 
+
+a. After recompiling twice, there is now a number of new folders in the Target folder including: "generated-sources", "genereated-test-sources", "maven-status", & "surefire-report".
+
+b. The output says that the test was run & says that there were no failures, errors or skips. I'm not sure if this 'confirms' that the test was a success but it does mean that it didn't cause any obvious issues. 
+
+c. Only one test called "edu.studio.sample.SampleTest" was run.
+
+d. 4 plugins were found: maven-surefire-plugin, maven-compiler-plugin, maven-clean-plugin, & maven-resources-plugin
+
+6.
+
+a. The final output is a JAR file containing a snapshot of the lab.
+
+b. The maven-jar-plugin is used to perform this final 
+
+c. The JAR file contains the *.class file for the tests. This includes all of the files and items within the edu file.
+
+7. Output: Hello Maven
+
+8. In this lab, I was able to learn how to run unit tests in & create .class files from Maven.
+
+
