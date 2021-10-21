@@ -14,7 +14,7 @@ c. There is 1 Compiled Source Class & 0 compiled test classes so far.
 
 d. Output from Eclipse:
 
-[INFO] Scanning for projects...
+[INFO] Scanning for projects... 
 [INFO] 
 [INFO] ------------------------< edu.studio:maven-lab >------------------------
 [INFO] Building maven-lab 0.0.1-SNAPSHOT
